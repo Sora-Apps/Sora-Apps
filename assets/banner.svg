@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Sora-Apps — Privacy-First Open-Source Android Apps">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#00E5FF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="84%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#7C4DFF" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#7C4DFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#7C4DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base card -->
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#glowCyan)"/>
+  <rect width="1200" height="280" rx="20" fill="url(#glowViolet)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Left geometric shield emblem -->
+  <g transform="translate(96, 66)">
+    <rect x="0" y="0" width="148" height="148" rx="34" fill="#0F172A" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.65"/>
+    <path d="M74 26 L116 43 V76 C116 104 97 122 74 131 C51 122 32 104 32 76 V43 Z"
+          fill="url(#accent)" fill-opacity="0.12" stroke="url(#accent)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M56 76 L69 89 L94 61"
+          fill="none" stroke="#E0F2FE" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title & tagline -->
+  <g transform="translate(284, 118)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">
+      Sora-Apps
+    </text>
+    <rect x="2" y="18" width="440" height="3" rx="1.5" fill="url(#lineGrad)"/>
+    <text x="2" y="54" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500">
+      Privacy-First Open-Source Android Apps
+    </text>
+    <text x="2" y="84" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+      100% On-Device  ·  Zero Telemetry  ·  No Cloud  ·  Built in Kotlin &amp; Jetpack Compose
+    </text>
+  </g>
+
+  <!-- Subtle decorative nodes on right -->
+  <g opacity="0.55">
+    <circle cx="1065" cy="92" r="5" fill="#00F0FF"/>
+    <circle cx="1115" cy="148" r="4" fill="#6366F1"/>
+    <circle cx="1045" cy="196" r="4.5" fill="#8B5CF6"/>
+    <line x1="1065" y1="92" x2="1115" y2="148" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="1115" y1="148" x2="1045" y2="196" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="1065" y1="92" x2="1045" y2="196" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1"/>
+  </g>
+</svg>
