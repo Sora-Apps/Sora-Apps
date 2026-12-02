@@ -25,6 +25,7 @@ Independent developer building clean, transparent, **100% on-device Android priv
 | :--- | :--- | :---: | :---: |
 | **[NetVeil](https://github.com/Sora-Apps/NetVeil)** | System-wide local DNS VPN, HTTPS filter proxy & per-app firewall for Android (no root, English & German) | [![Release](https://img.shields.io/github/v/release/Sora-Apps/NetVeil?style=flat-square&color=0EA5E9)](https://github.com/Sora-Apps/NetVeil/releases/latest) | [![License](https://img.shields.io/github/license/Sora-Apps/NetVeil?style=flat-square&color=3B82F6)](https://github.com/Sora-Apps/NetVeil/blob/main/LICENSE) |
 
+- **Website:** [sora-apps.github.io/NetVeil](https://sora-apps.github.io/NetVeil/)
 - **Download Latest APK:** [NetVeil Releases](https://github.com/Sora-Apps/NetVeil/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Sora-Apps/NetVeil/total?style=flat-square&color=10B981)](https://github.com/Sora-Apps/NetVeil/releases)
 - **Privacy Policy:** [PRIVACY.md](https://github.com/Sora-Apps/NetVeil/blob/main/PRIVACY.md)
 
@@ -42,7 +43,7 @@ Unabhängige Entwicklung moderner, transparenter **Android-Datenschutz-Apps**, d
 ### Ausgewähltes Projekt
 
 - **[NetVeil](https://github.com/Sora-Apps/NetVeil)** — Systemweiter Werbe-, Tracker- und Malware-Blocker mit lokaler App-Firewall, HTTPS-Filter-Proxy, 8-Punkte-Selbsttest und integriertem In-App-Updater (Android 8–15+, ohne Root, automatisch auf Deutsch & Englisch).
-  - [Aktuelle APK herunterladen](https://github.com/Sora-Apps/NetVeil/releases/latest) · [Datenschutzerklärung](https://github.com/Sora-Apps/NetVeil/blob/main/PRIVACY.md)
+  - [Website](https://sora-apps.github.io/NetVeil/) · [Aktuelle APK herunterladen](https://github.com/Sora-Apps/NetVeil/releases/latest) · [Datenschutzerklärung](https://github.com/Sora-Apps/NetVeil/blob/main/PRIVACY.md)
 
 ### Grundsätze
 - **100 % lokal:** Datenverkehr, eigene Regeln, Zertifikate und Statistiken bleiben ausschließlich auf deinem Gerät.
