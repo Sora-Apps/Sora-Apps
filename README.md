@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="./assets/banner.png" alt="Sora-Apps — Privacy-First Open-Source Android Apps" width="100%" />
 </p>
 
@@ -26,7 +26,7 @@ Independent developer building clean, transparent, **100% on-device Android priv
 | **[SoraGuard](https://github.com/Sora-Apps/SoraGuard)** | System-wide local DNS VPN (DoH/DoT), CNAME cloaking shield, local HTTPS cosmetic proxy & per-app firewall for Android smartphones, tablets, Google TV & Fire TV (no root, English & German) | [![Release](https://img.shields.io/github/v/release/Sora-Apps/SoraGuard?style=flat-square&color=38BDF8)](https://github.com/Sora-Apps/SoraGuard/releases/latest) | [![License](https://img.shields.io/github/license/Sora-Apps/SoraGuard?style=flat-square&color=34D399)](https://github.com/Sora-Apps/SoraGuard/blob/main/LICENSE) |
 
 - **Website:** [sora-apps.github.io/SoraGuard](https://sora-apps.github.io/SoraGuard/)
-- **Download Latest APK:** [SoraGuard Releases](https://github.com/Sora-Apps/SoraGuard/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Sora-Apps/SoraGuard/total?style=flat-square&color=10B981)](https://github.com/Sora-Apps/SoraGuard/releases)
+- **Download Latest APK:** [SoraGuard Releases](https://github.com/Sora-Apps/SoraGuard/releases/latest)
 - **Privacy Policy:** [PRIVACY.md](https://github.com/Sora-Apps/SoraGuard/blob/main/PRIVACY.md)
 
 ### Core Principles
