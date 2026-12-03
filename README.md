@@ -1,10 +1,10 @@
-<p align="center">
+﻿<p align="center">
   <img src="./assets/banner.svg" alt="Sora-Apps — Privacy-First Open-Source Android Apps" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%208--15%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8-15+" />
-  <img src="https://img.shields.io/badge/Stack-Kotlin%20%26%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin & Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Platform-Android%208--15%2B%20%7C%20TV-34D399?style=flat-square&logo=android&logoColor=080B10" alt="Android 8-15+ and TV" />
+  <img src="https://img.shields.io/badge/Stack-Kotlin%20%26%20Compose-38BDF8?style=flat-square&logo=kotlin&logoColor=080B10" alt="Kotlin & Jetpack Compose" />
   <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-0EA5E9?style=flat-square" alt="100% On-Device" />
   <img src="https://img.shields.io/badge/Telemetry-Zero-10B981?style=flat-square" alt="Zero Telemetry" />
 </p>
@@ -23,14 +23,14 @@ Independent developer building clean, transparent, **100% on-device Android priv
 
 | Project | Description | Latest Release | License |
 | :--- | :--- | :---: | :---: |
-| **[NetVeil](https://github.com/Sora-Apps/NetVeil)** | System-wide local DNS VPN, HTTPS filter proxy & per-app firewall for Android (no root, English & German) | [![Release](https://img.shields.io/github/v/release/Sora-Apps/NetVeil?style=flat-square&color=0EA5E9)](https://github.com/Sora-Apps/NetVeil/releases/latest) | [![License](https://img.shields.io/github/license/Sora-Apps/NetVeil?style=flat-square&color=3B82F6)](https://github.com/Sora-Apps/NetVeil/blob/main/LICENSE) |
+| **[SoraGuard](https://github.com/Sora-Apps/SoraGuard)** | System-wide local DNS VPN (DoH/DoT), CNAME cloaking shield, local HTTPS cosmetic proxy & per-app firewall for Android smartphones, tablets, Google TV & Fire TV (no root, English & German) | [![Release](https://img.shields.io/github/v/release/Sora-Apps/SoraGuard?style=flat-square&color=38BDF8)](https://github.com/Sora-Apps/SoraGuard/releases/latest) | [![License](https://img.shields.io/github/license/Sora-Apps/SoraGuard?style=flat-square&color=34D399)](https://github.com/Sora-Apps/SoraGuard/blob/main/LICENSE) |
 
-- **Website:** [sora-apps.github.io/NetVeil](https://sora-apps.github.io/NetVeil/)
-- **Download Latest APK:** [NetVeil Releases](https://github.com/Sora-Apps/NetVeil/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Sora-Apps/NetVeil/total?style=flat-square&color=10B981)](https://github.com/Sora-Apps/NetVeil/releases)
-- **Privacy Policy:** [PRIVACY.md](https://github.com/Sora-Apps/NetVeil/blob/main/PRIVACY.md)
+- **Website:** [sora-apps.github.io/SoraGuard](https://sora-apps.github.io/SoraGuard/)
+- **Download Latest APK:** [SoraGuard Releases](https://github.com/Sora-Apps/SoraGuard/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Sora-Apps/SoraGuard/total?style=flat-square&color=10B981)](https://github.com/Sora-Apps/SoraGuard/releases)
+- **Privacy Policy:** [PRIVACY.md](https://github.com/Sora-Apps/SoraGuard/blob/main/PRIVACY.md)
 
 ### Core Principles
-- **100% On-Device:** Your traffic, rules, certificates, and stats never leave your smartphone.
+- **100% On-Device:** Your traffic, rules, certificates, and stats never leave your device.
 - **Zero Telemetry:** No analytics SDKs, no crash uploaders, no accounts, no developer servers.
 - **Verifiable Open Source:** Signed releases with published SHA-256 checksums and reproducible GPLv3 source code.
 
@@ -42,8 +42,8 @@ Unabhängige Entwicklung moderner, transparenter **Android-Datenschutz-Apps**, d
 
 ### Ausgewähltes Projekt
 
-- **[NetVeil](https://github.com/Sora-Apps/NetVeil)** — Systemweiter Werbe-, Tracker- und Malware-Blocker mit lokaler App-Firewall, HTTPS-Filter-Proxy, 8-Punkte-Selbsttest und integriertem In-App-Updater (Android 8–15+, ohne Root, automatisch auf Deutsch & Englisch).
-  - [Website](https://sora-apps.github.io/NetVeil/) · [Aktuelle APK herunterladen](https://github.com/Sora-Apps/NetVeil/releases/latest) · [Datenschutzerklärung](https://github.com/Sora-Apps/NetVeil/blob/main/PRIVACY.md)
+- **[SoraGuard](https://github.com/Sora-Apps/SoraGuard)** — Systemweiter Werbe-, Tracker- und Malware-Blocker mit verschlüsseltem DoH/DoT-DNS-VPN, CNAME-Cloaking-Schutz, lokalem HTTPS-Kosmetikproxy, Echtzeit-Seitenschutz, App-Firewall, 8-Punkte-Selbsttest und signiertem In-App-Updater für Smartphones, Tablets, Google TV & Fire TV (Android 8–15+, ohne Root, automatisch auf Deutsch & Englisch).
+  - [Website](https://sora-apps.github.io/SoraGuard/) · [Aktuelle APK herunterladen](https://github.com/Sora-Apps/SoraGuard/releases/latest) · [Datenschutzerklärung](https://github.com/Sora-Apps/SoraGuard/blob/main/PRIVACY.md)
 
 ### Grundsätze
 - **100 % lokal:** Datenverkehr, eigene Regeln, Zertifikate und Statistiken bleiben ausschließlich auf deinem Gerät.
